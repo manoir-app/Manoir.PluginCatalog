@@ -1,4 +1,4 @@
-catalog: https://github.com/manoir-app/Manoir.PluginCatalog
+catalog: 
 plugins:
   - domain:
       code: Core
@@ -8,3 +8,11 @@ plugins:
             - code: Platform
               name: MaNoir Platform Core
               repoUrl: https://github.com/manoir-app/MaNoir.Platform
+  - domain:
+      code: HomeAutomation
+      categories:
+        - code: Core
+          plugins:
+            - code: home-automation
+              name: Home Automation
+              repoUrl: https://github.com/manoir-app/Manoir.HomeAutomation.Core
