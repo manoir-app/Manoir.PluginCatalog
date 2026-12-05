@@ -1,0 +1,21 @@
+apiVersion: manoir/v1
+kind: AvailablePlugin
+repoUrl: https://github.com/manoir-app/Manoir.Inventory
+displayName: Inventory
+publisher: MaNoir
+version: 0.1.0
+minimumMaNoirVersion: 0.0.0
+announcedContributions:
+  - kind: adminui.page
+    labels:
+      en: Inventory
+      fr-FR: Inventaire
+deployment:
+  group: inventory
+  adminUi:
+    pathPrefix: /inventory
+    service: admin-ui
+    port: 8080
+  artifacts:
+    - kind: compose
+      path: deploy/docker-compose.yml
